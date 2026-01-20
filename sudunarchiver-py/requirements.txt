@@ -1,0 +1,11 @@
+# SUDUnarchiver Python Requirements
+
+# Core dependencies
+PyQt6>=6.4.0
+JPype1>=1.4.1
+
+# Optional development dependencies
+# Uncomment if you want to install development tools
+# pytest>=7.0
+# black>=22.0
+# flake8>=4.0
